@@ -20,4 +20,4 @@ ha-ffmpeg
 pymicro_vad
 pyspeex_noise
 radios
-vtherm_api >= 0.15.0
+vtherm_api @ git+https://github.com/Shadow-230/vtherm_api@a6fa7b30e4174bfe37bdcfa55ddb6c6983e95560
